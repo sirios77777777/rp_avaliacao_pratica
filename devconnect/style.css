@@ -1,3 +1,7 @@
+#pagina{
+   background-color: #f4f6f9; 
+}
+
 
 .cabeçalho {
     display: flex;
@@ -6,6 +10,44 @@
     justify-content: space-between;
     align-items: center;
     gap: 110px; ;
+    color: #ffffff;
     background-color: #102a43;
+}
+
+#text00{
+    font-size: 14px;
+    color: #f5a623;
+    background-color: #163a5f;
+    justify-content: flex-end;
+    padding: 30px;
+    
+}
+
+#texto{
+ color: #ffffff;   
+ font-size: 40px;
+}
+
+#descritivo{
+    color:#ffffff;
+   font-size :16px;
+}
+
+#data{
+    color:#ffffff;
+   font-size :16px;
 
 }
+
+#botao{
+    color: #102a43;
+   background-color: #f5a623;
+    border-bottom: #102a43;
+    border-radius: 6px;
+    font-size: 15px;
+    font-style: unset;
+}
+
+
+
+
